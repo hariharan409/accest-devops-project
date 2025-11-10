@@ -1,0 +1,67 @@
+{
+  "info": {
+    "name": "ACEest Postman Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://{{host}}/health",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "health"
+          ]
+        }
+      }
+    },
+    {
+      "name": "List Members",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://{{host}}/api/members",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "members"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Add Member",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Charlie\", \"membership\": \"basic\"}"
+        },
+        "url": {
+          "raw": "http://{{host}}/api/members",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "members"
+          ]
+        }
+      }
+    }
+  ]
+}
